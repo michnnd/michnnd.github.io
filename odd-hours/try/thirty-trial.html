@@ -1,0 +1,388 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thirty free trial</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src data: blob:;connect-src 'none';form-action 'none';base-uri 'none'">
+<style>:root{--m:#ffb800;--p:#d6004f;--k:#211136;--w:#fff;--s:#f4eefb;--ok:#0b6b4f}
+[hidden]{display:none!important}*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--w);color:var(--k);font:16px/1.55 "Avenir Next","Segoe UI",Roboto,system-ui,sans-serif}
+.in{max-width:1180px;margin:auto;padding-inline:max(4vw,16px)}header{background:var(--k)}header .in{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding-block:12px}
+.tag{background:var(--m);padding:6px 16px 6px 34px;font-size:24px;line-height:1.2;clip-path:polygon(18px 0,100% 0,100% 100%,18px 100%,0 50%);position:relative}.tag:before{content:"";position:absolute;left:17px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:9px;background:var(--k)}
+nav{display:flex;gap:4px}nav button{background:none;color:#fff;border:0;padding:0 14px}nav button[aria-pressed=true]{background:#fff;color:var(--k)}
+button,.btn,input,select,textarea{font:inherit;border-radius:6px;min-height:44px}button,.btn{background:var(--p);color:#fff;border:2px solid var(--p);padding:8px 18px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center}button:disabled{opacity:.45;cursor:not-allowed}
+.ghost{background:none;color:inherit;border-color:currentColor}.link{background:none;border:0;color:var(--p);text-decoration:underline;padding:0 4px}:focus-visible,.drop:focus-within{outline:3px solid var(--p);outline-offset:3px}
+input,select,textarea{width:100%;border:2px solid var(--k);background:#fff;color:var(--k);padding:8px 10px}label{display:block;font-weight:600}input[type=checkbox],input[type=radio]{width:20px;height:20px;min-height:0;accent-color:var(--p);flex:none;margin:0}.ck{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:500}
+.hero{background:var(--m);padding-block:clamp(28px,5vw,64px)}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px;align-items:center}h1{font-size:clamp(34px,5vw,54px);line-height:1.04;margin:0 0 18px;letter-spacing:-.02em;text-wrap:balance}h2{font-size:27px;line-height:1.15;margin:36px 0 10px}p{max-width:68ch}.quiet{font-size:15px}
+#f{background:#fff;padding:20px;border-radius:10px;display:grid;gap:14px}.drop{border:2px dashed var(--k);border-radius:8px;padding:26px 14px;text-align:center;cursor:pointer;position:relative}.drop.over{background:var(--s)}.drop input{position:absolute;inset:0;opacity:0;height:100%;cursor:pointer}.drop b{display:block;font-size:19px}.drop span{font-weight:400;font-size:14px}.two,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-bottom:16px}
+#loaded{list-style:none;margin:0;padding:0;font-size:14px}#loaded li{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;overflow-wrap:anywhere}#loaded input,#loaded select{width:150px}#loaded label{font-size:13px}#loaded .link{white-space:nowrap;flex:none}.btns{display:flex;flex-wrap:wrap;gap:10px}
+#msg{margin:0;max-width:none;background:var(--p);color:#fff;text-align:center;font-weight:600;position:sticky;top:0;z-index:5}#msg:not(:empty){padding:10px 16px}
+#tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:2px;margin:18px 0}#tiles div{background:var(--s);padding:16px}#tiles b{display:block;font-size:40px;line-height:1}#tiles .bad{background:var(--p);color:#fff}
+#warn p{background:var(--s);padding:12px 16px;margin:8px 0;max-width:none}.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:22px 0}.bar label{flex:1 1 170px}
+.it{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:center;border-top:2px solid var(--k);padding:18px 0}.it h3{margin:0;font-size:18px;line-height:1.25;overflow-wrap:anywhere}.it small{font-size:14px;display:block}.it svg{width:100%;height:auto;display:block}.v{font-weight:700;color:var(--p)}.v.ok{color:var(--ok)}.v.none{color:inherit}.it s{opacity:.75}.fix{font-size:20px;font-weight:700}
+.how{padding-block:20px 40px}#audit .in,#pack .in{padding-block:36px}.big{font-size:22px;font-weight:700}fieldset{border:0;border-top:2px solid var(--k);margin:0;padding:18px 0;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px}legend{font-size:20px;font-weight:700;padding:0;float:left;width:100%;grid-column:1/-1}fieldset p{margin:0 0 6px}fieldset ul{margin:0;padding-left:20px}.opt{display:flex;flex-wrap:wrap;gap:4px 16px}.opt label{display:flex;gap:8px;align-items:center;min-height:44px;font-weight:500}textarea{min-height:70px}fieldset img{max-width:150px;display:block;margin-top:8px}.det{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:14px;align-items:center;border-top:1px solid #bbb;padding:8px 0}
+#paper{background:#fff;color:#111;max-width:820px;margin:0 auto 50px;padding:44px;border:1px solid #999;overflow-wrap:anywhere}#paper h1{font-size:30px}#paper h2{font-size:20px;margin:24px 0 6px}#paper table{width:100%;border-collapse:collapse;font-size:14px}#paper td,#paper th{border-bottom:1px solid #aaa;padding:6px 8px 6px 0;text-align:left;vertical-align:top}#paper img{display:block;width:100%;max-width:240px;height:auto}#paper td{min-width:64px}.sign{margin-top:44px;display:flex;gap:40px}.sign span{flex:1;border-top:1px solid #111;padding-top:4px;font-size:14px}.draft{font-weight:700;color:var(--p)}footer{border-top:2px solid var(--k);font-size:14px;padding-block:18px}
+@media(max-width:760px){.it,fieldset{grid-template-columns:minmax(0,1fr);gap:10px}#paper{padding:20px;border-width:1px 0}.det{grid-template-columns:minmax(0,1fr) 128px}}
+@media print{header,footer,.noprint,#msg{display:none!important}#paper{border:0;margin:0;padding:0;max-width:none}tr,.keep{break-inside:avoid}@page{margin:16mm}}
+</style></head><body><div class="noprint" id="trial" style="background:#161616;color:#fff;padding:10px 16px;text-align:center;font-size:15px">Free trial. It checks everything, shows your first three products, and keeps the downloads for the full version.</div>
+<header><div class="in"><div class="tag"><b>Thirty</b></div><nav aria-label="Sections"><button data-t="prices" aria-pressed="true">Prices</button><button data-t="audit" aria-pressed="false">Self-audit</button><button data-t="pack" aria-pressed="false">Report</button></nav></div></header>
+<p id="msg" role="status" aria-live="polite"></p>
+<main id="prices"><section class="hero"><div class="in cols"><div><h1>Can you prove your "was" price?</h1>
+<p>From 1 January 2027, an Indian online shop that announces a price cut must also show its lowest price from the 30 days before. Your old orders already hold that record.</p>
+<p class="quiet">Files are read inside this page. It has no way to send them anywhere.</p></div>
+<form id="f" onsubmit="return false"><label class="drop" id="dz"><input type="file" id="files" multiple accept=".csv,text/csv,.txt"><b>Drop your export files here</b><span>Orders CSV, products CSV, older product exports or a price log</span></label>
+<ul id="loaded"></ul><div class="two"><label>Sale announced on<input type="date" id="start"></label><label>Currency<select id="cur"><option>INR</option><option>EUR</option><option>GBP</option><option>USD</option><option>AED</option></select></label></div>
+<label>The prices in the newest product file are<select id="plan"><option value="">Choose one</option><option value="live">live in the shop now</option><option value="plan">planned for the sale, not live yet</option></select></label>
+<label class="ck"><input type="checkbox" id="disc" checked> Count line discounts as the price paid</label>
+<label class="ck"><input type="checkbox" id="canc" checked> Count cancelled orders</label>
+<div class="btns"><button id="demo" type="button" class="ghost">Try it with sample data</button><button id="clear" type="button" class="ghost">Start again</button></div></form></div></section>
+<section id="out" hidden><div class="in"><h2 id="sum"></h2><div id="tiles"></div><div id="warn"></div>
+<div class="bar"><label>Find<input id="q" type="search" placeholder="Product or SKU"></label><label>Show<select id="flt"><option value="">All products</option><option value="fix">Needs a change</option><option value="low">Look at yourself</option><option value="hole">Not proven yet</option><option value="ok">Matches</option><option value="none">No discount shown</option></select></label>
+<button id="dlfix">Download the changes</button><button id="dlundo" class="ghost">Download undo file</button><button id="dlev" class="ghost">Download evidence</button></div><div id="list"></div><button id="more" class="ghost" hidden>Show more</button></div></section>
+<section class="in how"><h2>Where to get the files</h2><ol><li>Shopify: Orders, then Export. Choose orders by date and cover at least the last 60 days.</li><li>Shopify: Products, then Export, all products. WooCommerce product exports work too.</li><li>No orders for an item? Add a CSV with the columns Date, SKU, Name and Price. <button id="tpl" class="link">Download a blank price log</button></li><li>Best record of all: export your products once a week and keep the files. Add them here and every product gets a dated price, even if nothing sold.</li></ol><h2>How it decides</h2><p>The rule defines the prior price as "the lowest price of a good or service thirty days prior to the announcement". This tool reads that as the lowest price at any time in the 30 days before. Ask your adviser to confirm that reading. Orders can prove that a price was low, but not that it was never lower, so the tool suggests lowering or removing an old price and never raising one. A price seen up to 30 days before the period counts if nothing newer replaced it.</p></section></main>
+<main id="audit" hidden><section class="in"><h1>Walk your own shop, honestly</h1><p>These are the 13 patterns named in India's 2023 dark pattern guidelines. The descriptions are short summaries. Try each test on a phone, then record what you saw.</p><p id="prog" class="big"></p><div id="pats"></div>
+<h2>Details your shop must show</h2><p>A short list taken from the amended Rule 4 and Rule 7. Marketplaces have extra duties that are not covered here.</p><div id="dets"></div>
+<div class="btns"><button id="save">Save my work to a file</button><label class="btn ghost">Open saved work<input type="file" id="open" accept=".json" hidden></label></div></section></main>
+<main id="pack" hidden><section class="in noprint"><h1>Your audit record</h1><div class="grid"><label>Legal name of the business<input id="biz"></label><label>Website<input id="site" placeholder="https://"></label><label>Checked by<input id="who"></label><label>Role<input id="role"></label><div><b>Checks done</b><p id="when"></p></div></div><p id="block"></p><button id="print">Print or save as PDF</button></section><article id="paper"></article></main>
+<footer class="in"><p>Thirty is a record-keeping tool, not legal advice. It does not certify a shop, and no government body has approved it. Have a lawyer or chartered accountant review anything you publish. <span id="ver"></span></p></footer>
+<script>"use strict";{
+const TRIAL = true;
+// Thirty: pure logic. Money is held in integer paise/cents so that no comparison depends on floating point.
+function parseCSV(text) {
+  text = String(text).replace(/^\uFEFF/, '');
+  const rows = []; let row = [], cell = '', q = false, i = 0;
+  const first = text.split(/\r?\n/, 1)[0].replace(/"[^"]*"/g, '');
+  const n = c => first.split(c).length;
+  const sep = n(';') > n(',') ? ';' : n('\t') > n(',') ? '\t' : ',';
+  while (i < text.length) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; }
+      else cell += c;
+    } else if (c === '"' && cell === '') q = true;
+    else if (c === sep) { row.push(cell); cell = ''; }
+    else if (c === '\n' || c === '\r') {
+      if (c === '\r' && text[i + 1] === '\n') i++;
+      row.push(cell); rows.push(row); row = []; cell = '';
+    } else cell += c;
+    i++;
+  }
+  if (q) throw new Error('The file ends in the middle of a quoted cell. It may have been cut short; export it again.');
+  if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+  const clean = rows.filter(r => r.some(c => c.trim() !== ''));
+  return { headers: (clean[0] || []).map(h => h.trim()), rows: clean.slice(1), sep };
+}
+function toCSV(headers, rows, sep = ',') {
+  const e = v => { v = String(v ?? ''); return /["\r\n]/.test(v) || v.includes(sep) || v !== v.trim() ? '"' + v.replace(/"/g, '""') + '"' : v; };
+  return [headers, ...rows].map(r => r.map(e).join(sep)).join('\r\n') + '\r\n';
+}
+// Stops a spreadsheet from running a cell as a formula. Used only on reports, never on the store file.
+const safeCell = v => /^[=+\-@\t\r]/.test(String(v ?? '')) ? "'" + v : String(v ?? '');
+
+function money(v) {
+  let s = String(v ?? '').replace(/^[^\d\-]*[A-Za-z]+\.(?=\s*\d)/, '').replace(/[^\d.,\-]/g, '');
+  if (!/\d/.test(s) || /^-?[1-9]\d{0,2}\.\d{3}$/.test(s)) return null; // 1.499 can mean 1,499 or 1.50, so it is never guessed
+  const neg = s.startsWith('-'); s = s.replace(/-/g, '');
+  const d = s.lastIndexOf('.'), c = s.lastIndexOf(',');
+  if (c > d && s.length - c - 1 !== 3) s = s.replace(/\./g, '').replace(',', '.'); // 1.499,00
+  else s = s.replace(/,/g, '');                                                      // 1,499.00 and 1,49,999
+  if ((s.match(/\./g) || []).length > 1) s = s.replace(/\./g, '');
+  const [a, b = ''] = s.split('.');
+  const p = Number(a || 0) * 100 + Number((b + '00').slice(0, 2)) + (Number(b[2] || 0) >= 5 ? 1 : 0);
+  return Number.isSafeInteger(p) ? (neg ? -p : p) : null;
+}
+const plain = p => (p / 100).toFixed(2);
+const show = (p, cur = 'INR') => p == null ? '' : new Intl.NumberFormat(cur === 'INR' ? 'en-IN' : 'en', { style: 'currency', currency: cur, minimumFractionDigits: p % 100 ? 2 : 0 }).format(p / 100);
+
+const DAY = 864e5;
+const toNum = d => Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10)) / DAY;
+const toDay = n => new Date(n * DAY).toISOString().slice(0, 10);
+const addDays = (d, n) => toDay(toNum(d) + n);
+function day(v, style = 'dmy') { // the shop's own calendar date, exactly as the export wrote it
+  const s = String(v ?? '').trim(); let m, y, mo, d;
+  if ((m = s.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/))) [, y, mo, d] = m;
+  else if ((m = s.match(/^(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})/))) { [, d, mo, y] = m; if (style === 'mdy') [d, mo] = [mo, d]; }
+  else return null;
+  const out = `${y}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+  return toDay(toNum(out)) === out ? out : null;
+}
+
+// Dates such as 05/12/2026 can be read two ways. One value above 12 settles it for the whole column.
+function dateStyle(csv) {
+  const i = find(csv.headers, 'Created at', 'Date'); let a = false, b = false, any = false;
+  for (const r of csv.rows) { const m = at(r, i).match(/^(\d{1,2})[-/.](\d{1,2})[-/.]\d{4}/); if (!m) continue; any = true; if (+m[1] > 12) a = true; if (+m[2] > 12) b = true; }
+  return !any ? 'iso' : a && b ? 'mixed' : a ? 'dmy' : b ? 'mdy' : 'unsure';
+}
+// Store files should be UTF-8. Excel on Windows often re-saves them in an older encoding.
+function decode(bytes) { try { return { text: new TextDecoder('utf-8', { fatal: true }).decode(bytes), old: false }; } catch { return { text: new TextDecoder('windows-1252').decode(bytes), old: true }; } }
+const norm = h => h.toLowerCase().replace(/[^a-z0-9]/g, '');
+const find = (headers, ...names) => { const h = headers.map(norm); for (const n of names) { const i = h.indexOf(norm(n)); if (i >= 0) return i; } return -1; };
+const at = (r, i) => i < 0 ? '' : (r[i] ?? '').trim();
+const nameKey = s => 'n:' + s.toLowerCase().replace(/\s+/g, ' ').trim();
+const skuKey = s => 's:' + s.toLowerCase().trim();
+
+function kind(headers) {
+  if (find(headers, 'Lineitem price') >= 0) return 'orders';
+  if (find(headers, 'Variant Price', 'Price', 'Regular price') >= 0 && find(headers, 'Handle', 'URL handle') >= 0) return 'products';
+  if (find(headers, 'Regular price') >= 0) return 'products';
+  if (find(headers, 'Date') >= 0 && find(headers, 'Price') >= 0) return 'log';
+  return null;
+}
+
+function readOrders({ headers: h, rows }, { includeLineDiscounts = true, style = 'dmy', includeCancelled = true, want = null } = {}) {
+  const c = { order: find(h, 'Name'), at: find(h, 'Created at'), cur: find(h, 'Currency'), code: find(h, 'Discount Code'), qty: find(h, 'Lineitem quantity'),
+    name: find(h, 'Lineitem name'), price: find(h, 'Lineitem price'), sku: find(h, 'Lineitem sku'), disc: find(h, 'Lineitem discount'), src: find(h, 'Source'), gone: find(h, 'Cancelled at'), pay: find(h, 'Financial Status') };
+  if (c.at < 0 || c.price < 0 || c.name < 0) throw new Error('This order file has no "Created at", "Lineitem name" or "Lineitem price" column.');
+  const obs = [], skipped = { zero: 0, date: 0, price: 0, currency: 0 }, codes = {}, seen = {};
+  let last = {}, currency = null, offline = 0, cancelled = 0;
+  for (const r of rows) {
+    const no = at(r, c.order);
+    if (!no || no !== last.no) last = { no, d: null, cur: '' };
+    const d = day(at(r, c.at), style) || last.d, cur = at(r, c.cur) || last.cur; last.d = d; last.cur = cur; last.src = at(r, c.src) || last.src; last.gone ||= !!at(r, c.gone) || /^voided$/i.test(at(r, c.pay));
+    const code = at(r, c.code); if (code) codes[code] = (codes[code] || 0) + 1;
+    if (!at(r, c.name) && !at(r, c.price)) continue;
+    if (!d) { skipped.date++; continue; }
+    if (cur) { currency ??= cur; if (cur !== (want || currency)) { skipped.currency++; continue; } }
+    const list = money(at(r, c.price)); if (list == null) { skipped.price++; continue; }
+    const qty = Math.max(1, parseInt(at(r, c.qty), 10) || 1), off = money(at(r, c.disc)) || 0;
+    const price = includeLineDiscounts ? list - Math.ceil(off / qty) : list;
+    if (price <= 0) { skipped.zero++; continue; }
+    const sku = at(r, c.sku), name = at(r, c.name);
+    if (/^(pos|shopify_draft_order|draft)/i.test(last.src || '')) offline++; if (last.gone) { cancelled++; if (!includeCancelled) continue; } obs.push({ sku, name, day: d, price, source: last.gone ? 'cancelled order' : 'order', ref: no }); seen[no] = 1;
+  }
+  return { obs, skipped, codes, currency, offline, cancelled, orders: Object.keys(seen).length };
+}
+
+function readProducts({ headers: h, rows }, asOf = null) {
+  const c = { handle: find(h, 'URL handle', 'Handle', 'ID'), title: find(h, 'Title', 'Name'), sku: find(h, 'SKU', 'Variant SKU'),
+    price: find(h, 'Price', 'Variant Price'), was: find(h, 'Compare-at price', 'Variant Compare At Price'), from: find(h, 'Date sale price starts'), to: find(h, 'Date sale price ends'), opts: [1, 2, 3].flatMap(n => [find(h, `Option${n} Name`), find(h, `Option${n} Value`)]).filter(i => i >= 0) };
+  const woo = c.price < 0 && find(h, 'Regular price') >= 0;
+  if (woo) { c.price = find(h, 'Sale price'); c.was = find(h, 'Regular price'); }
+  if (c.price < 0 || c.was < 0) throw new Error('This product file has no price column or no compare-at price column. Export all columns and try again.');
+  const opts = [1, 2, 3].map(n => find(h, `Option${n} Value`)), titles = {}, out = [];
+  rows.forEach((r, i) => {
+    const handle = at(r, c.handle), title = at(r, c.title); if (title) titles[handle] ??= title;
+    const raw = money(at(r, c.price)), was = money(at(r, c.was));
+    const price = woo && raw == null ? was : raw;           // WooCommerce: no sale price means it sells at the regular price
+    if (price == null) return;                              // extra image rows carry no price
+    const v = opts.map(o => at(r, o)).filter(x => x && x !== 'Default Title').join(' / ');
+    const t = titles[handle] || handle;
+    let sell = price, old = woo && raw == null ? null : was, live = price;
+    if (woo && raw != null && asOf) { const a = day(at(r, c.from)), b = day(at(r, c.to)); if (b && b < asOf) { sell = live = was ?? price; old = null; } else if (a && a > asOf) live = was ?? price; } // a finished sale is not a discount; a planned one is not live yet
+    out.push({ row: i, handle, sku: at(r, c.sku), name: v ? `${t} - ${v}` : t, price: sell, was: old, live });
+  });
+  return { items: out, cols: c, woo };
+}
+
+function readLog({ headers: h, rows }, style = 'dmy') {
+  const c = { d: find(h, 'Date'), p: find(h, 'Price'), s: find(h, 'SKU'), n: find(h, 'Name', 'Product', 'Title') };
+  const obs = []; let bad = 0;
+  rows.forEach((r, i) => { const d = day(at(r, c.d), style), p = money(at(r, c.p));
+    if (!d || !p || p < 0 || !(at(r, c.s) || at(r, c.n))) bad++; else obs.push({ sku: at(r, c.s), name: at(r, c.n), day: d, price: p, source: 'log', ref: 'row ' + (i + 2) }); });
+  return { obs, bad };
+}
+const snapshot = (items, d, ref) => items.map(p => ({ sku: p.sku, name: p.name, day: d, price: p.live ?? p.price, source: 'snapshot', ref }));
+
+const STALE = 30, GAP = 7; // days: how old a carried-over price may be, and the longest silence we accept as a full record
+const VERDICT = {
+  none: { label: 'No discount shown', act: 'Nothing to change' },
+  unclear: { label: 'Cannot tell which product', act: 'Give each variant its own SKU, then check again' },
+  unknown: { label: 'No price record', act: 'Add a price log for this item' },
+  nocut: { label: 'Not a price cut', act: 'Remove the old price' },
+  high: { label: 'Old price too high', act: 'Lower the old price' },
+  low: { label: 'Old price below the record', act: 'Look at this one yourself. This tool never raises a price' },
+  part: { label: 'No conflict found, but days are missing', act: 'Fill the missing days with a price log' },
+  ok: { label: 'No conflict found', act: 'Nothing to change' }
+};
+const FIX = ['nocut', 'high'];
+// A record can only prove that the price was at least this low. So changes are suggested downwards, never upwards.
+function analyse(items, obs, { start, lookback = 30, today = null }) {
+  const from = addDays(start, -lookback), to = addDays(start, -1), early = !!today && today < start;
+  const by = new Map(), skus = new Map(), names = new Map(), inc = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+  for (const p of items) { if (p.sku) inc(skus, skuKey(p.sku)); inc(names, nameKey(p.name)); }
+  const add = (k, o) => { if (!by.has(k)) by.set(k, []); by.get(k).push(o); };
+  for (const o of obs) { if (o.sku) add(skuKey(o.sku), o); if (o.name) add(nameKey(o.name), o); }
+  return items.map(p => {
+    const dup = !!p.sku && skus.get(skuKey(p.sku)) > 1, twin = names.get(nameKey(p.name)) > 1; // shared SKUs or names cannot identify one variant
+    const a = p.sku && !dup ? by.get(skuKey(p.sku)) || [] : [];
+    // A record under the same name counts unless its SKU belongs to another product in the shop today.
+    const b = twin ? [] : (by.get(nameKey(p.name)) || []).filter(o => !o.sku || !p.sku || skuKey(o.sku) === skuKey(p.sku) || !skus.has(skuKey(o.sku)));
+    const renamed = b.some(o => o.sku && p.sku && skuKey(o.sku) !== skuKey(p.sku));
+    const all = [...new Set([...a, ...b])].sort((x, y) => x.day < y.day ? -1 : x.day > y.day ? 1 : x.price - y.price);
+    const win = all.filter(o => o.day >= from && o.day <= to), before = all.filter(o => o.day < from && o.day >= addDays(from, -STALE));
+    let prior = null, proof = null, carried = false;
+    for (const o of win) if (prior == null || o.price < prior) { prior = o.price; proof = o; }
+    // The last price seen shortly before the window may still have been on sale when the window opened, so the cautious answer counts it.
+    if (before.length) { const lastDay = before[before.length - 1].day, o = before.find(x => x.day === lastDay);
+      const firstIn = win[0]?.day; if (firstIn !== from && (prior == null || o.price < prior)) { prior = o.price; proof = o; carried = true; } }
+    const days = [...new Set(win.map(o => o.day))]; let gap = lookback;
+    if (days.length) { gap = 0; let prev = toNum(from) - 1; for (const d of [...days.map(toNum), toNum(to) + 1]) { gap = Math.max(gap, d - prev - 1); prev = d; } }
+    let v;
+    if (!p.was || p.was <= p.price) v = 'none';
+    else if (prior == null) v = (dup || !p.sku) && twin ? 'unclear' : 'unknown';
+    else if (prior <= p.price) v = 'nocut';
+    else v = p.was > prior ? 'high' : p.was < prior ? 'low' : gap > GAP || early ? 'part' : 'ok';
+    const pct = w => w && w > p.price ? Math.floor((w - p.price) * 100 / w) : 0;
+    return { ...p, verdict: v, prior, proof, carried, renamed, early, days: days.length, gap, win, from, to, dup, claimPct: pct(p.was), truePct: pct(prior),
+      newWas: v === 'nocut' ? null : v === 'high' ? prior : p.was };
+  });
+}
+// The smallest file Shopify accepts for this change: handle, title, options and the old price. Every variant of a changed product is listed.
+const changes = () => ({ text: '', undo: '', changed: 0, products: 0 }), evidence = () => '';
+function sha256(bytes) {
+  const K = [], H = []; let n = 2; const frac = x => ((x - Math.floor(x)) * 4294967296) | 0;
+  while (K.length < 64) { let p = true; for (let f = 2; f * f <= n; f++) if (n % f === 0) { p = false; break; } if (p) { if (H.length < 8) H.push(frac(Math.sqrt(n))); K.push(frac(Math.cbrt(n))); } n++; }
+  const l = bytes.length, m = new Uint8Array(((l + 72) >> 6) << 6); m.set(bytes); m[l] = 128; const dv = new DataView(m.buffer);
+  dv.setUint32(m.length - 8, Math.floor(l / 536870912)); dv.setUint32(m.length - 4, (l << 3) >>> 0);
+  const w = new Int32Array(64), rr = (x, k) => (x >>> k) | (x << (32 - k));
+  for (let o = 0; o < m.length; o += 64) {
+    for (let i = 0; i < 16; i++) w[i] = dv.getInt32(o + i * 4);
+    for (let i = 16; i < 64; i++) { const a = w[i - 15], b = w[i - 2]; w[i] = (w[i - 16] + (rr(a, 7) ^ rr(a, 18) ^ (a >>> 3)) + w[i - 7] + (rr(b, 17) ^ rr(b, 19) ^ (b >>> 10))) | 0; }
+    let [a, b, c, d, e, f, g, h] = H;
+    for (let i = 0; i < 64; i++) { const t = (h + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25)) + ((e & f) ^ (~e & g)) + K[i] + w[i]) | 0, u = ((rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & b) ^ (a & c) ^ (b & c))) | 0; h = g; g = f; f = e; e = (d + t) | 0; d = c; c = b; b = a; a = (t + u) | 0; }
+    [a, b, c, d, e, f, g, h].forEach((x, i) => H[i] = (H[i] + x) | 0);
+  }
+  return H.map(x => (x >>> 0).toString(16).padStart(8, '0')).join('');
+}
+
+const PATTERNS = [
+ ['False urgency', 'Untrue scarcity or time pressure that pushes a shopper to buy now.', ['Open a product with a countdown. Reload it in a private window. Does the timer restart?', 'Compare every "only 2 left" message with real stock.', 'Check that "14 people are viewing" style messages use real counts.']],
+ ['Basket sneaking', 'Extra items, donations or services added at checkout without the shopper asking.', ['Add one item and go to payment. Is the total only that item plus fees you already disclosed?', 'Look for pre-ticked insurance, gift wrap, tips or donations.']],
+ ['Confirm shaming', 'Wording that uses guilt, fear or ridicule to steer a choice.', ['Read the "no" option on every pop-up, donation box and cancellation screen aloud. Is it neutral?']],
+ ['Forced action', 'Making a shopper do something unrelated in order to get what they came for.', ['Buy as a guest. Are you made to join a newsletter, install an app or share contacts?', 'Check that marketing consent is separate from placing the order.']],
+ ['Subscription trap', 'Cancelling is impossible, hidden or much harder than joining.', ['Count the steps to subscribe and the steps to cancel.', 'Check whether payment details are demanded for a free trial.', 'If you sell no subscriptions, mark this as not applicable.']],
+ ['Interface interference', 'Design that highlights some information and hides other information to misdirect.', ['Is the decline or close button as easy to see as the accept button?', 'On a phone, are fees, returns and conditions readable without hunting?']],
+ ['Bait and switch', 'Advertising one outcome and then delivering another.', ['Click your live adverts. Is the advertised item in stock at the advertised price?', 'Check that the shopper is not sent to a dearer or lower quality item instead.']],
+ ['Drip pricing', 'Price elements hidden at first and revealed late.', ['Write down the first price shown, then the final price. Was every fee shown before checkout?', 'Check cash-on-delivery, handling and platform fees.']],
+ ['Disguised advertisement', 'Adverts made to look like ordinary content, reviews or news.', ['Are paid reviews, influencer posts and sponsored placements clearly labelled?']],
+ ['Nagging', 'Repeated interruptions that are unrelated to what the shopper is doing.', ['Browse five pages. How often do pop-ups return after you close them?', 'Does the site keep asking to send notifications after a refusal?']],
+ ['Trick question', 'Confusing or double-negative wording that misleads the shopper.', ['Read each tick box literally. Is it plain what ticking it does?']],
+ ['SaaS billing', 'Collecting recurring payments quietly, without clear notice.', ['Are shoppers told before a free trial becomes paid and before each renewal?', 'If you take no recurring payments, mark this as not applicable.']],
+ ['Rogue malware', 'Fake virus warnings or tricks that lead to harmful software.', ['Review every third-party script and advert network on the site.', 'Browse on a phone and look for redirects or fake alerts.']]
+];
+const DETAILS = [
+ ['Legal name is displayed', 'Rule 4(4)'], ['Head office and all branch addresses are displayed', 'Rule 4(4)'], ['Customer care and grievance officer contacts are displayed', 'Rule 4(4)'],
+ ['Complaints are acknowledged within 48 hours, with a copy of the recorded complaint', 'Rule 4(5)'], ['Complaints are resolved within one month', 'Rule 4(5)'],
+ ['Importer and country of origin are shown for imported goods', 'Rule 4(6)'], ['Joined the National Consumer Helpline convergence process', 'Rule 4(7)'],
+ ['Sponsored listings are clearly labelled', 'Rule 4, new sub-rule'], ['Reduced price and prior price are both shown for every price cut', 'Rule 4, new sub-rule'],
+ ['Seller name on invoices is the same font size as the shop name', 'Rule 4, new sub-rule'], ['Return, refund, warranty and delivery information is accurate', 'Rule 7(1)'],
+ ['A self-audit for dark patterns is done every year, and a certificate saying so is displayed prominently', 'Rule 4, new sub-rule']
+];
+
+const $ = s => document.querySelector(s), el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [x, v] of Object.entries(a)) x === 'text' ? e.textContent = v : x in e && x !== 'list' ? e[x] = v : e.setAttribute(x, v); e.append(...k.filter(x => x != null)); return e; };
+const local = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const KEY = TRIAL ? 'thirty-trial.v1' : 'thirty.v1'; let files = [], res = [], main = null, shown = 60, demo = false;
+let S = { a: {}, d: {}, m: {} }; try { const x = JSON.parse(localStorage.getItem(KEY)); if (x?.a && x.d && x.m) S = x; } catch {}
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { say('This browser could not store your notes. Use "Save my work to a file".'); } };
+const say = t => { $('#msg').textContent = t; };
+const cur = () => $('#cur').value;
+function save(name, text, type = 'text/csv') { const a = el('a', { href: URL.createObjectURL(new Blob([text], { type: type + ';charset=utf-8' })), download: name }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
+
+const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const stop = t => { res = []; main = null; $('#out').hidden = true; if (t) say(t); paper(); };
+async function take(list, isDemo = false) {
+  say(''); if (demo && !isDemo) { files = []; demo = false; $('#plan').value = ''; } const bad = [];
+  for (const f of list) { try {
+    const buf = new Uint8Array(await f.arrayBuffer()), t = decode(buf), csv = parseCSV(t.text), k = kind(csv.headers);
+    if (!k) throw new Error('This does not look like an orders, products or price log file.');
+    if (k === 'products') readProducts(csv); if (k === 'orders') readOrders(csv);
+    const hash = sha256(buf); if (files.some(x => x.hash === hash)) throw new Error('This file is already loaded.');
+    files.push({ name: f.name, k, csv, hash, old: t.old, style: k === 'products' ? 'iso' : dateStyle(csv), day: ymd(new Date(f.lastModified || Date.now())) });
+  } catch (e) { bad.push(`${f.name}: ${e.message}`); } }
+  demo = isDemo; run(); if (bad.length) say(bad.join(' '));
+}
+function run() { try { work(); } catch (e) { stop('The check stopped, so no result is shown: ' + e.message); } }
+function work() {
+  const newest = files.filter(f => f.k === 'products').sort((a, b) => a.day < b.day ? 1 : a.day > b.day ? -1 : files.indexOf(b) - files.indexOf(a))[0]; for (const f of files) f.snap = f.k === 'products' && f !== newest;
+  $('#loaded').replaceChildren(...files.map((f, i) => el('li', {}, el('span', { text: `${f.name} (${f.k === 'log' ? 'price log' : f.k === 'orders' ? 'orders' : f.snap ? 'older prices' : 'shop as it is now'})` }),
+    f.k === 'products' ? el('label', {}, 'Exported on', el('input', { type: 'date', value: f.day, onchange: e => { f.day = e.target.value || f.day; run(); } })) : ['unsure', 'mixed'].includes(f.style) ? el('label', {}, 'Dates are written', el('select', { onchange: e => { f.pick = e.target.value; run(); } }, ...[['', 'Choose'], ['dmy', 'day/month/year'], ['mdy', 'month/day/year']].map(([v, t]) => el('option', { value: v, text: t, selected: (f.pick || '') === v })))) : null,
+    el('button', { type: 'button', className: 'link', text: 'Remove', onclick: () => { files.splice(i, 1); run(); } }))));
+  main = newest; const w = []; res = []; $('#out').hidden = !main;
+  if (!main) { stop(files.length ? 'Now add your products CSV, so there are "was" prices to check.' : ''); return; }
+  const start = $('#start').value; if (!start) { stop('Choose the day the sale was announced.'); return; }
+  if (!$('#plan').value) { stop('One more answer: are the prices in your product file live in the shop now, or planned for the sale?'); return; }
+  const ask = files.find(f => ['unsure', 'mixed'].includes(f.style) && !f.pick); if (ask) { stop(`${ask.name} has dates that can be read two ways, such as 05/12/2026. Choose how they are written, next to the file name.`); return; }
+  const today = local(), P = readProducts(main.csv, main.day), obs = [], put = a => { for (const o of a) obs.push(o); }; main.p = P; let z = 0;
+  const planned = $('#plan').value === 'plan';
+  for (const f of files) { const style = f.pick || f.style; if (f.old) w.push(`${f.name} was saved in an older Windows format, probably by Excel. Accents were converted. Check a few names, or use the file straight from the shop.`);
+    if (f.k === 'orders') { const r = readOrders(f.csv, { includeLineDiscounts: $('#disc').checked, includeCancelled: $('#canc').checked, style, want: cur() }); if (!r.obs.length && r.skipped.currency) { stop(`${f.name} has no orders in ${cur()}. Its first order is in ${r.currency}. Choose the currency of your Indian prices, or add the right file.`); return; } put(r.obs); f.count = r.obs.length; z += r.skipped.zero;
+      if (r.skipped.currency) w.push(`${r.skipped.currency} order lines in ${f.name} use another currency and were left out.`);
+      if (r.skipped.date + r.skipped.price) w.push(`${r.skipped.date + r.skipped.price} order lines in ${f.name} had no readable date or price and were left out.`);
+      if (r.cancelled) w.push(`${r.cancelled} order lines in ${f.name} were cancelled or voided. ${$('#canc').checked ? 'They are counted, because the price was still offered. Untick “Count cancelled orders” if they were only tests.' : 'They are left out.'}`);
+      if (r.offline) w.push(`${r.offline} order lines in ${f.name} came from the till or from draft orders. They are counted. If those prices were never shown online, remove them from the file.`);
+      const c = Object.keys(r.codes); if (c.length) w.push(`Discount codes were used (${c.slice(0, 5).join(', ')}${c.length > 5 ? ' and more' : ''}). Order-level codes are not counted as a lower price here. Ask your adviser if any code was open to everyone.`); }
+    if (f.k === 'log') { const r = readLog(f.csv, style); put(r.obs); f.count = r.obs.length; if (r.bad) w.push(`${r.bad} rows in ${f.name} had no date, price or product and were left out.`); }
+    if (f.snap) { const o = snapshot(readProducts(f.csv, f.day).items, f.day, f.name); put(o); f.count = o.length; }
+  }
+  if (main.csv.headers.some(h => /^(compare at )?price \/ /i.test(h.trim()))) w.push('This product file also has separate prices for some markets. This check reads only the main price. If India has its own market price, check those by hand.');
+  if (!planned) put(snapshot(P.items, main.day, main.name)); // prices that are live now are a record too
+  if (z) w.push(`${z} order lines had a price of zero, such as free gifts, and were left out.`);
+  res = analyse(P.items, obs, { start, today }); main.count = res.length;
+  const n = k => res.filter(r => k.includes(r.verdict)).length, s = k => k === 1 ? '' : 's', fix = n(FIX), low = n(['low']), hole = n(['part', 'unknown', 'unclear']);
+  if (today < start) w.unshift(`This is an early check. The 30 days run to ${addDays(start, -1)} and are not over, so nothing is marked as matching yet. Run it again with fresh exports on ${start}.`);
+  if (res.some(r => r.renamed)) w.push('Some orders have the same product name but an old SKU that is no longer in your shop. Those prices were counted.');
+  if (res.some(r => r.dup)) w.push('Some variants share one SKU. Those were matched by name only.');
+  if (P.woo && fix) w.push('WooCommerce uses the regular price for selling as well, so this tool does not write a file for it. Change these products by hand.');
+  $('#sum').textContent = fix ? `${fix} "was" price${s(fix)} ${fix > 1 ? 'do' : 'does'} not match your own record` : low ? `${low} "was" price${s(low)} to look at yourself` : hole ? `No conflicts found, but ${hole} discount${s(hole)} cannot be proven yet` : 'No conflicts found in these files';
+  $('#tiles').replaceChildren(...[[fix, 'need a change', fix ? 'bad' : ''], [low, 'to look at yourself'], [hole, 'not proven yet'], [n(['ok']), 'no conflict found'], [n(['none']), 'show no discount']].map(([b, t, c]) => el('div', { className: c || '' }, el('b', { text: b }), t)));
+  $('#warn').replaceChildren(...(demo ? ['This is made-up sample data.'] : []).concat(w).map(t => el('p', { text: t }))); $('#dlfix').disabled = !fix || TRIAL || P.woo; $('#dlundo').disabled = $('#dlfix').disabled; $('#dlev').disabled = TRIAL; shown = 60; list(); paper();
+}
+function chart(r) {
+  const W = 420, H = 92, n = 30, a = toNum(r.from), pts = [...new Map(r.win.map(o => [o.day + o.price, [toNum(o.day) - a, o.price]])).values()].slice(0, 2000); const all = [...pts.map(p => p[1]), r.prior, r.was, r.price].filter(x => x != null); if (!pts.length && !r.carried) return el('small', { text: 'No record in this period.' });
+  const lo = Math.min(...all), hi = Math.max(...all), y = v => 12 + (hi === lo ? 30 : (hi - v) / (hi - lo) * (H - 34)), x = d => 6 + d * (W - 12) / n, ns = 'http://www.w3.org/2000/svg';
+  const s = (t, at, txt) => { const e = document.createElementNS(ns, t); for (const k in at) e.setAttribute(k, at[k]); if (txt) e.textContent = txt; return e; };
+  const g = s('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `Recorded prices from ${r.from} to ${r.to}. Lowest ${show(r.prior, cur())}.` });
+  g.append(s('line', { x1: 6, x2: W - 6, y1: y(r.prior), y2: y(r.prior), stroke: '#d6004f', 'stroke-width': 2, 'stroke-dasharray': '5 4' }));
+  for (const [d, p] of pts) g.append(s('rect', { x: x(d) + 1, y: y(p) - 3, width: (W - 12) / n - 2, height: 6, rx: 1, fill: p === r.prior ? '#d6004f' : '#211136' }));
+  g.append(s('text', { x: 6, y: H - 3, 'font-size': 12, fill: '#211136' }, r.from), s('text', { x: W - 6, y: H - 3, 'font-size': 12, 'text-anchor': 'end', fill: '#211136' }, r.to)); return g;
+}
+function list() {
+  const q = $('#q').value.toLowerCase().trim(), f = $('#flt').value, order = { nocut: 0, high: 1, low: 2, unclear: 3, unknown: 4, part: 5, ok: 6, none: 7 };
+  const L = res.filter(r => (!q || (r.name + ' ' + r.sku).toLowerCase().includes(q)) && (!f || (f === 'fix' ? FIX.includes(r.verdict) : f === 'hole' ? ['part', 'unknown', 'unclear'].includes(r.verdict) : r.verdict === f))).sort((a, b) => order[a.verdict] - order[b.verdict]);
+  const cap = TRIAL && !demo ? 3 : shown; $('#list').replaceChildren(...L.slice(0, cap).map(r => { const v = VERDICT[r.verdict];
+    return el('div', { className: 'it' }, el('div', {}, el('h3', { text: r.name }), el('small', { text: r.sku ? 'SKU ' + r.sku : 'No SKU' }), el('div', {}, el('b', { text: show(r.price, cur()) }), r.was ? el('span', {}, ' ', el('s', { text: show(r.was, cur()) }), r.claimPct ? ` ${r.claimPct}% off` : '') : null)),
+      el('div', {}, chart(r)), el('div', {}, el('div', { className: 'v ' + (r.verdict === 'ok' ? 'ok' : r.verdict === 'none' ? 'none' : ''), text: v.label }), r.prior != null && r.verdict !== 'none' ? el('div', {}, 'Lowest on record: ', el('b', { text: show(r.prior, cur()) })) : null,
+        r.proof && r.verdict !== 'none' ? el('small', { text: `${r.proof.day}, ${r.proof.source} ${r.proof.ref}${r.carried ? '. Last price seen before the period, so it may still have applied.' : ''}` }) : null, r.verdict !== 'none' && r.prior != null ? el('small', { text: `${r.days} of 30 days have a record. Longest gap: ${r.gap} day${r.gap === 1 ? '' : 's'}.` }) : null, el('small', { text: v.act + (r.verdict === 'high' ? ` to ${show(r.newWas, cur())}${r.truePct ? ` (${r.truePct}% off)` : ''}` : '') })));
+  }), ...(L.length ? [] : [el('p', { text: 'Nothing matches this search.' })])); $('#more').hidden = L.length <= shown || (TRIAL && !demo); if (TRIAL && !demo && L.length > 3) $('#list').append(el('p', { className: 'v', text: `${L.length - 3} more ${L.length === 4 ? 'is' : 'are'} listed in the full version.` }));
+}
+const OPT = { clear: 'Not found', fixed: 'Found and fixed', found: 'Found, still open', na: 'Not applicable' };
+function audit() {
+  $('#pats').replaceChildren(...PATTERNS.map(([n, d, t], i) => { const v = S.a[i] ||= {}; const again = el('button', { type: 'button', className: 'link', id: 'ag' + i, hidden: !v.r, text: 'Checked again today', onclick: () => { v.on = local(); keep(); prog(); again.textContent = 'Date set to today'; } }), img = el('img', { alt: 'Evidence for ' + n, src: v.img || '', hidden: !v.img });
+    return el('fieldset', {}, el('legend', { text: n }), el('div', {}, el('p', { text: d }), el('ul', {}, ...t.map(x => el('li', { text: x })))), el('div', {}, el('div', { className: 'opt' }, ...Object.entries(OPT).map(([k, l]) => el('label', {}, el('input', { type: 'radio', name: 'p' + i, value: k, checked: v.r === k, onchange: () => { v.r = k; v.on = local(); again.hidden = false; keep(); prog(); } }), l))), again,
+      el('label', {}, 'What you saw', el('textarea', { id: 'n' + i, value: v.n || '', oninput: e => { v.n = e.target.value; keep(); paper(); } })), el('label', {}, 'Screenshot', el('input', { type: 'file', accept: 'image/png,image/jpeg,image/webp', onchange: async e => { const f = e.target.files[0]; if (!f) return; try { v.img = await shrink(f); img.src = v.img; img.hidden = false; keep(); paper(); } catch { say('That image could not be read.'); } } })), img)); }));
+  $('#dets').replaceChildren(...DETAILS.map(([t, r], i) => el('label', { className: 'det' }, el('span', {}, t, el('small', { text: ' ' + r })), el('select', { id: 'd' + i, onchange: e => { S.d[i] = e.target.value; keep(); paper(); } }, ...[['', 'Not checked'], ['yes', 'Yes'], ['no', 'No'], ['na', 'Not applicable']].map(([v, l]) => el('option', { value: v, text: l, selected: (S.d[i] || '') === v }))))));
+  for (const k of ['biz', 'site', 'who', 'role']) $('#' + k).value = S.m[k] || ''; prog();
+}
+async function shrink(f) { const b = await createImageBitmap(f), k = Math.min(1, 900 / Math.max(b.width, b.height)), c = el('canvas', { width: Math.round(b.width * k), height: Math.round(b.height * k) }), x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(b, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .72); }
+const prog = () => { const d = PATTERNS.filter((_, i) => S.a[i]?.r).length; $('#prog').textContent = `${d} of 13 checked`; paper(); };
+function status() { const today = local(), un = PATTERNS.filter((_, i) => !S.a[i]?.r).map(p => p[0]), open = PATTERNS.filter((_, i) => S.a[i]?.r === 'found').map(p => p[0]), miss = [['biz', 'business name'], ['site', 'website'], ['who', 'name of the person who checked']].filter(([k]) => !S.m[k]?.trim()).map(x => x[1]);
+  const on = PATTERNS.map((_, i) => S.a[i]?.r ? S.a[i].on || '' : '').filter(Boolean).sort(), old = on.filter(d => d < addDays(today, -365)).length, when = !on.length ? 'not started' : on[0] === on[on.length - 1] ? on[0] : `${on[0]} to ${on[on.length - 1]}`; return { un, open, miss, old, when, ready: !un.length && !open.length && !miss.length && !old }; }
+function paper() {
+  const m = S.m, s = status(), why = []; if (s.old) why.push(`${s.old} checks are more than a year old`); const also = DETAILS.filter((_, i) => S.d[i] === 'no').map(d => d[0]), px = demo ? 0 : res.filter(r => FIX.includes(r.verdict)).length; if (px) also.push(`${px} "was" prices do not match the record`); $('#when').textContent = s.when; if (s.un.length) why.push(`${s.un.length} patterns not checked yet`); if (s.open.length) why.push('still open: ' + s.open.join(', ')); if (s.miss.length) why.push('missing: ' + s.miss.join(', '));
+  $('#block').textContent = s.ready ? 'All 13 patterns are recorded and none is still open. The declaration is ready for you to read and sign.' : 'The declaration stays a draft. ' + why.join('; ') + '.';
+  const row = (...c) => el('tr', {}, ...c.map(x => el('td', {}, x ?? ''))), head = (...c) => el('tr', {}, ...c.map(x => el('th', { text: x })));
+  const F = res.filter(r => !['ok', 'none'].includes(r.verdict));
+  const bare = s.un.length === 13 && main && res.length > 0; // nothing audited yet, so the paper is only the price record
+  $('#paper').replaceChildren(...[el('h1', { text: bare ? 'Price record' : 'Dark pattern self-audit record' }), el('p', { text: `${m.biz || 'Business name not entered'}. ${m.site || 'Website not entered'}. ${bare ? '' : `Checks done: ${s.when}.`}` }),
+    bare ? null : s.ready ? el('p', { text: `Declaration by the business: we checked the website named above (${s.when}) against the 13 patterns listed in Annexure 1 of the Guidelines for Prevention and Regulation of Dark Patterns, 2023. Our findings are recorded below, and no pattern we found remains open. This is our own statement. No government body or third party has verified it.` }) : el('p', { className: 'draft', text: 'Draft. Not a completed audit.' }),
+    also.length && !bare ? el('p', { className: 'draft', text: 'Other open points: ' + also.join('; ') + '.' }) : null, bare ? null : el('h2', { text: 'Findings' }), bare ? null : el('table', {}, head('Pattern', 'Result', 'Date', 'Notes'), ...PATTERNS.map(([n], i) => { const v = S.a[i] || {}; return row(n, OPT[v.r] || 'Not checked', v.on || '', el('div', {}, v.n || '', v.img ? el('img', { src: v.img, alt: 'Evidence for ' + n }) : null)); })),
+    bare ? null : el('h2', { text: 'Shop details' }), bare ? null : el('table', {}, head('Duty', 'Rule', 'Answer'), ...DETAILS.map(([t, r], i) => row(t, r, { yes: 'Yes', no: 'No', na: 'Not applicable' }[S.d[i]] || 'Not checked'))),
+    main && res.length ? el('div', {}, el('h2', { text: 'Price check' }), el('p', { text: `${demo ? 'Sample data. ' : ''}${res.length} products checked for a sale announced on ${$('#start').value}. ${F.length ? F.length + ' need attention or have an incomplete record.' : 'No conflicts were found in the files supplied.'} The check can only see prices that appear in those files.` }),
+      F.length ? el('table', {}, head('Product', 'Old price shown', 'Lowest on record', 'Seen in', 'Result'), ...F.slice(0, TRIAL && !demo ? 3 : 200).map(r => row(r.name, show(r.was, cur()), r.prior == null ? 'None' : show(r.prior, cur()), r.proof ? `${r.proof.day}, ${r.proof.source} ${r.proof.ref}` : '', VERDICT[r.verdict].label))) : null, F.length > 200 ? el('p', { text: `${F.length - 200} more are listed in the evidence CSV.` }) : null,
+      el('h2', { text: 'Files used' }), el('table', {}, head('File', 'Records', 'SHA-256 fingerprint'), ...files.map(f => row(f.name, String(f.count ?? ''), f.hash)))) : null,
+    el('div', { className: 'sign keep' }, el('span', { text: `${m.who || 'Name'}${m.role ? ', ' + m.role : ''}` }), el('span', { text: 'Signature and date' }))].filter(Boolean));
+}
+function sample() {
+  const T0 = $('#start').value, d = n => addDays(T0, -n), it = [['Block print kurta', 'Indigo', 'KRT-IN', 1299, 2999, [1799, 1799, 1499, 1799]], ['Block print kurta', 'Madder', 'KRT-MD', 1299, 1799, [1799, 1799, 1799, 1799]], ['Brass oil lamp', '', 'LMP-01', 899, 1899, [899, 899, 849, 899]], ['Jute market bag', '', 'BAG-07', 449, 999, [599, 649, 599, 599]], ['Neem wood comb', '', 'CMB-02', 249, null, [249, 249]], ['Silk stole', 'Marigold', 'STL-MG', 1999, 3499, []]];
+  const oh = ['Name', 'Currency', 'Discount Code', 'Created at', 'Lineitem quantity', 'Lineitem name', 'Lineitem price', 'Lineitem sku', 'Lineitem discount'], o = []; let n = 1040;
+  it.forEach(([t, v, s, , , ps], i) => ps.forEach((p, j) => o.push(['#' + ++n, 'INR', '', `${d(28 - j * 6 - i)} 11:20:00 +0530`, '1', v ? `${t} - ${v}` : t, p + '.00', s, '0.00'])));
+  const ph = ['Handle', 'Title', 'Option1 Name', 'Option1 Value', 'Variant SKU', 'Variant Price', 'Variant Compare At Price'], p = it.map(([t, v, s, a, w]) => [t.toLowerCase().replace(/ /g, '-'), t, v ? 'Colour' : 'Title', v || 'Default Title', s, a, w ?? '']);
+  return [new File([toCSV(oh, o)], 'sample_orders.csv'), new File([toCSV(ph, p)], 'sample_products.csv')];
+}
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => { document.querySelectorAll('nav button').forEach(x => x.setAttribute('aria-pressed', x === b)); for (const m of ['prices', 'audit', 'pack']) $('#' + m).hidden = m !== b.dataset.t; scrollTo(0, 0); paper(); });
+$('#files').onchange = e => { take([...e.target.files]); e.target.value = ''; }; for (const t of ['dragover', 'dragleave', 'drop']) $('#dz').addEventListener(t, e => { e.preventDefault(); $('#dz').classList.toggle('over', t === 'dragover'); if (t === 'drop') take([...e.dataTransfer.files]); });
+$('#start').value = local() < '2027-01-01' ? '2027-01-01' : local(); $('#start').onchange = $('#cur').onchange = $('#disc').onchange = $('#canc').onchange = $('#plan').onchange = run; $('#q').oninput = $('#flt').onchange = () => { shown = 60; list(); }; $('#more').onclick = () => { shown += 200; list(); };
+$('#demo').onclick = () => { files = []; $('#cur').value = 'INR'; $('#plan').value = 'plan'; take(sample(), true); }; $('#clear').onclick = () => { files = []; demo = false; $('#plan').value = ''; say(''); run(); };
+const file = () => changes(main.csv, main.p.cols, res); $('#dlfix').onclick = () => { const r = file(); save('old_prices_changed.csv', r.text); say(`${r.changed} old price${r.changed === 1 ? '' : 's'} changed in ${r.products} product${r.products === 1 ? '' : 's'}. Download the undo file too. In Shopify, tick "Overwrite products with matching handles", and try one product first.`); };
+$('#dlundo').onclick = () => { save('old_prices_undo.csv', file().undo); say('Import this file the same way to put the old prices back.'); };
+$('#dlev').onclick = () => save('price_evidence.csv', evidence(res, cur())); $('#tpl').onclick = () => save('price_log.csv', 'Date,SKU,Name,Price\r\n');
+$('#save').onclick = () => save('thirty-audit.json', JSON.stringify(S), 'application/json'); $('#open').onchange = async e => { try { const x = JSON.parse(await e.target.files[0].text()); if (!x?.a || !x.d || !x.m) throw 0; for (const v of Object.values(x.a)) if (v.img && !/^data:image\/(jpeg|png|webp);base64,/.test(v.img)) delete v.img; if (PATTERNS.some((_, i) => S.a[i]?.r) && !confirm('Replace the audit notes on this page with the ones in the file?')) { e.target.value = ''; return; } S = x; keep(); audit(); say('Saved work opened.'); } catch { say('That is not a Thirty work file.'); } e.target.value = ''; };
+for (const k of ['biz', 'site', 'who', 'role']) $('#' + k).oninput = e => { S.m[k] = e.target.value; keep(); paper(); }; $('#print').onclick = () => print(); $('#print').disabled = TRIAL; $('#ver').textContent = 'Version 1.0. Rules read on 22 December 2026.'; audit();
+addEventListener('storage', e => { if (e.key !== KEY || !e.newValue) return; try { S = JSON.parse(e.newValue); const at = document.activeElement?.id; audit(); if (at) document.getElementById(at)?.focus(); } catch {} });
+
+}</script></body></html>
