@@ -63,11 +63,15 @@ const Sky = (() => {
   const near = []; for (let i = 0; i < S.bright; i++) if (S.dist[i] < 140 && byIndex[i]) near.push(i); near.sort((a, b) => S.dist[a] - S.dist[b]);
   const info = i => ({ i, name: byIndex[i]?.[0] || '', con: byIndex[i]?.[1] || '', proper: !!byIndex[i]?.[3], hip: S.hip[i], dist: S.dist[i], mag: S.mag[i] });
   // The star whose distance in light years is closest to the age. A star with a real name, or an easy one to see, may win by a small margin.
-  const birthStar = age => { let best = null, bs = 1e9; for (const i of near) { const off = Math.abs(S.dist[i] - age), s = off + Math.max(0, S.mag[i] - 2) * .12 - (byIndex[i][3] ? .3 : 0) + (/Gliese|HD |Groombridge|\d G\./.test(byIndex[i][0]) ? 1.1 : 0); if (off < Math.max(1.3, age * .035) && s < bs) { bs = s; best = i; } } return best === null ? null : info(best); };
+  // How high a star ever climbs over a latitude, in degrees. Below 5 it is not worth looking for.
+  const top = (i, lat) => 90 - Math.abs(lat - Math.asin(S.z[i] / S.dist[i]) / D);
+  // With a latitude, a star that can never be seen from there is only used when no other fits.
+  const birthStar = (age, lat) => (lat === undefined ? null : pick(age, i => top(i, lat) >= 5)) || pick(age, () => true);
+  const pick = (age, ok) => { let best = null, bs = 1e9; for (const i of near) { if (!ok(i)) continue; const off = Math.abs(S.dist[i] - age), s = off + Math.max(0, S.mag[i] - 2) * .12 - (byIndex[i][3] ? .3 : 0) + (/Gliese|HD |Groombridge|\d G\./.test(byIndex[i][0]) ? 1.1 : 0); if (off < Math.max(1.3, age * .035) && s < bs) { bs = s; best = i; } } return best === null ? null : info(best); };
   const nextStar = age => { const i = near.find(j => S.dist[j] > age + .15 && (byIndex[j][3] || S.mag[j] < 3.4)); return i === undefined ? null : info(i); };
   const passed = age => { let c = 0; for (let i = 0; i < n; i++) if (S.dist[i] <= age) c++; return c; };
   const age = (birth, now) => (now - birth) / YEAR;
-  return { S, names, byIndex, lines: DATA.lines, near, info, altaz, frame, sidereal, birthStar, nextStar, passed, age, YEAR };
+  return { S, names, byIndex, lines: DATA.lines, near, info, altaz, frame, sidereal, birthStar, top, nextStar, passed, age, YEAR };
 })();
 if (typeof globalThis !== 'undefined') globalThis.Sky = Sky;
 
@@ -576,7 +580,7 @@ function go(s) { stage = s; document.body.dataset.stage = s; t0 = performance.no
 }
 const sun = () => { const d = me.date / 864e5 + 2440587.5 - 2451545, L = (280.46 + .9856474 * d) * D, a = (357.528 + .9856003 * d) * D, l = L + (1.915 * Math.sin(a) + .02 * Math.sin(2 * a)) * D, e = 23.44 * D; return Sky.altaz(Math.atan2(Math.cos(e) * Math.sin(l), Math.cos(l)) / D, Math.asin(Math.sin(e) * Math.sin(l)) / D, me.date, me.city.lat, me.city.lon).alt; };
 function endWords() { if (love) { const gap = Math.abs(love.age - me.age), first = love.age > me.age, y = gap < 1 ? 'less than a year' : `about ${Math.round(gap)} ${Math.round(gap) === 1 ? 'year' : 'years'}`; say(`${poss(love.name) || 'Their'} light is ${y} ${first ? 'ahead of' : 'behind'} yours.`, first ? 'Yours follows at the same speed, so the gap never closes.' : 'It follows at the same speed, so the gap never closes.'); return; }
-  const nx = Sky.nextStar(me.age), y = nx && new Date(+me.date + nx.dist * Sky.YEAR).getUTCFullYear(), c = Sky.passed(me.age), st = me.star; say(st ? `Look for ${st.name}${CON[st.con] ? ' in ' + CON[st.con] : ''}.` : 'No bright star fits your age this year.', `${st ? (st.mag < 2.6 ? 'It is easy to see without a telescope. ' : st.mag < 4.6 ? 'You can see it without a telescope from a dark place. ' : 'You need a very dark place, or binoculars. ') : ''}Your light has passed ${fmt(c)} of these stars${nx ? `, and it should reach ${nx.name} around ${y}` : ''}.`); }
+  const nx = Sky.nextStar(me.age), y = nx && new Date(+me.date + nx.dist * Sky.YEAR).getUTCFullYear(), c = Sky.passed(me.age), st = me.star, low = st && Sky.top(st.i, me.city.lat) < 5; say(st ? `${low ? 'Your star is' : 'Look for'} ${st.name}${CON[st.con] ? ' in ' + CON[st.con] : ''}.` : 'No bright star fits your age this year.', `${st ? (low ? `It never rises high enough to see from ${me.city.n}. ` : st.mag < 2.6 ? 'It is easy to see without a telescope. ' : st.mag < 4.6 ? 'You can see it without a telescope from a dark place. ' : 'You need a very dark place, or binoculars. ') : ''}Your light has passed ${fmt(c)} of these stars${nx ? `, and it should reach ${nx.name} around ${y}` : ''}.`); }
 const BACK = () => W > H ? 3.1 : 4.7, room = () => { $('#say').style.bottom = $('#bar').offsetHeight + 34 + 'px'; };
 const GROW = () => clamp(9000 + me.age * 360, 11000, 26000);
 function step(n) {
@@ -634,7 +638,7 @@ const real = (d, m, y) => { const x = new Date(Date.UTC(y, m, d)); return y >= 1
 const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 function read(d, m, y, city, time) { d = +digits(d); y = +digits(y); m = +m; if (!real(d, m, y)) return 'Please check the date. It needs a day, a month and a year from 1900 on.'; let c = CITIES.find(c => c.n === 'Abu Dhabi'); if (city.trim()) { const q = plain(city); c = CITIES.find(c => plain(c.n) === q) || CITIES.find(c => q.length > 2 && plain(c.n).startsWith(q)); if (!c) return 'That place is not in the list. Please choose the nearest large city.'; }
   let h = 21, mi = 0, known = false; if (time.trim()) { const x = digits(time).match(/^(\d{1,2})[:.]?(\d{2})?$/); if (!x || +x[1] > 23 || +(x[2] || 0) > 59) return 'Please write the time like 21:00.'; h = +x[1]; mi = +(x[2] || 0); known = true; }
-  const loc = Date.UTC(y, m, d, h, mi); let ms = loc - offset(loc, c.tz); ms = loc - offset(ms, c.tz); const date = new Date(ms); if (date > new Date()) return 'That moment is still to come.'; const age = Sky.age(date, new Date()); return { d, m, y, date, city: c, known, clock: `${String(h).padStart(2, '0')}:${String(mi).padStart(2, '0')}`, words: `${d} ${MON[m]} ${y}`, age, star: Sky.birthStar(age) }; }
+  const loc = Date.UTC(y, m, d, h, mi); let ms = loc - offset(loc, c.tz); ms = loc - offset(ms, c.tz); const date = new Date(ms); if (date > new Date()) return 'That moment is still to come.'; const age = Sky.age(date, new Date()); return { d, m, y, date, city: c, known, clock: `${String(h).padStart(2, '0')}:${String(mi).padStart(2, '0')}`, words: `${d} ${MON[m]} ${y}`, age, star: Sky.birthStar(age, c.lat) }; }
 function begin(v) { me = v; love = null; $('#start').classList.add('off'); setTimeout(() => $('#start').hidden = true, 1200); $('#say').style.opacity = 0; go('sky'); document.activeElement?.blur(); }
 $('#f').onsubmit = e => { e.preventDefault(); const v = read($('#d').value, $('#m').value, $('#y').value, $('#c').value, $('#t').value); if (typeof v === 'string') { $('#err').textContent = v; return; } $('#err').textContent = ''; sound(); au?.resume(); begin(v); };
 $('#skip').onclick = skip; $('#again').onclick = () => { $('#count').classList.add('off'); V.wide = 0; go('sky'); };
